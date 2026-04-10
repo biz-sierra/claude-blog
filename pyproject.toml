@@ -12,7 +12,7 @@ authors = [
 [project.optional-dependencies]
 core = [
     "textstat>=0.7.3",
-    "beautifulsoup4>=4.12.0",
+    "beautifulsoup4>=4.14.3",
 ]
 advanced = [
     "lxml",
@@ -25,7 +25,7 @@ advanced = [
 dev = [
     "pytest>=8.0",
     "textstat>=0.7.3",
-    "beautifulsoup4>=4.12.0",
+    "beautifulsoup4>=4.14.3",
 ]
 
 [tool.pytest.ini_options]
