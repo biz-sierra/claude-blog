@@ -11,7 +11,7 @@ authors = [
 
 [project.optional-dependencies]
 core = [
-    "textstat>=0.7.3",
+    "textstat>=0.7.13",
     "beautifulsoup4>=4.12.0",
 ]
 advanced = [
@@ -24,7 +24,7 @@ advanced = [
 ]
 dev = [
     "pytest>=8.0",
-    "textstat>=0.7.3",
+    "textstat>=0.7.13",
     "beautifulsoup4>=4.12.0",
 ]
 
